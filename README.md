@@ -1,7 +1,8 @@
-# Core Implementation
+# AVISTA: Core Implementation
 
-This package contains the core implementation of the paper's
-cost-aware sequential acquisition framework.
+This repository contains the core implementation of AVISTA (Adaptive Vision-Informed Sequential Tabular Acquisition), a sample-specific, cost-aware sequential attribute acquisition framework for image-tabular prediction.
+
+AVISTA adaptively determines which supplementary attributes to acquire for each instance based on initially available visual information, previously acquired evidence, and acquisition costs.
 
 ## Contents
 
