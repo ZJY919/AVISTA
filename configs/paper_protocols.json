@@ -1,0 +1,22 @@
+{
+  "seeds": [2024, 2025, 2026],
+  "datasets": {
+    "DVM": {"attributes": 16, "total_cost": 26, "primary_budget": 12, "budget_grid": [4, 6, 8, 10, 12], "cost_scenario": "source_aware"},
+    "SUN": {"attributes": 101, "total_cost": 366, "primary_budget": 105, "budget_grid": [30, 45, 60, 75, 90, 105], "cost_scenario": "difficulty_aware"},
+    "CelebA": {"attributes": 39, "total_cost": 76, "primary_budget": 12, "budget_grid": [4, 6, 8, 10, 12], "cost_scenario": "difficulty_aware"},
+    "Adoption": {"attributes": 24, "total_cost": 43, "primary_budget": 14, "budget_grid": [4, 6, 8, 10, 14], "cost_scenario": "source_aware"},
+    "CXR8Meta": {"attributes": 8, "total_cost": 10, "primary_budget": 10, "budget_grid": [2, 4, 6, 8, 10], "cost_scenario": "source_aware"},
+    "Paw": {"attributes": 12, "total_cost": 20, "primary_budget": 12, "budget_grid": [4, 6, 8, 10, 12], "cost_scenario": "difficulty_aware"},
+    "Avito": {"attributes": 13, "total_cost": 18, "primary_budget": 12, "budget_grid": [4, 6, 8, 10, 12], "cost_scenario": "difficulty_aware"}
+  },
+  "search_space": {
+    "learning_rate": [1e-5, 3e-5, 1e-4],
+    "ftt_learning_rate": [1e-5, 3e-5],
+    "token_dimension": [8, 16, 64, 128],
+    "merge_type": ["add", "concat"],
+    "cost_score_lambda": [0.03, 0.05, 0.1],
+    "cost_loss_lambda": [0.002, 0.01],
+    "budget_loss_lambda": [0.03, 0.05, 0.1],
+    "epsilon_stop": [0.0, 0.0001, 0.0005, 0.001, 0.005, 0.01]
+  }
+}

@@ -1,0 +1,6 @@
+torch>=2.0,<3
+torchvision>=0.15,<1
+pytorch-lightning>=2.0,<3
+torchmetrics>=1.0,<2
+rtdl>=0.0.13,<0.1
+pytest>=7,<9
