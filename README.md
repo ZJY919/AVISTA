@@ -1,7 +1,7 @@
 # Core Implementation
 
-This anonymized package contains the core implementation of the paper's
-image-first, query-before-value acquisition framework.
+This package contains the core implementation of the paper's
+cost-aware sequential acquisition framework.
 
 ## Contents
 
